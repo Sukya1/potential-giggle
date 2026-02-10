@@ -6,8 +6,16 @@
 	objectVersion = 77;
 	objects = {
 
+/* Begin PBXBuildFile section */
+		B4B3AC7D2F39789000C76A9D /* MLXEmbedders in Frameworks */ = {isa = PBXBuildFile; productRef = B4B3AC7C2F39789000C76A9D /* MLXEmbedders */; };
+		B4B3AC7F2F39789000C76A9D /* MLXLLM in Frameworks */ = {isa = PBXBuildFile; productRef = B4B3AC7E2F39789000C76A9D /* MLXLLM */; };
+		B4B3AC812F39789000C76A9D /* MLXLMCommon in Frameworks */ = {isa = PBXBuildFile; productRef = B4B3AC802F39789000C76A9D /* MLXLMCommon */; };
+		B4B3AC832F39789000C76A9D /* MLXVLM in Frameworks */ = {isa = PBXBuildFile; productRef = B4B3AC822F39789000C76A9D /* MLXVLM */; };
+/* End PBXBuildFile section */
+
 /* Begin PBXFileReference section */
 		B4B3AC502F39681600C76A9D /* testingStuff.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = testingStuff.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		B4B3AC672F39740500C76A9D /* model.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = model.app; sourceTree = BUILT_PRODUCTS_DIR; };
 /* End PBXFileReference section */
 
 /* Begin PBXFileSystemSynchronizedRootGroup section */
@@ -23,6 +31,17 @@
 			isa = PBXFrameworksBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				B4B3AC7F2F39789000C76A9D /* MLXLLM in Frameworks */,
+				B4B3AC812F39789000C76A9D /* MLXLMCommon in Frameworks */,
+				B4B3AC832F39789000C76A9D /* MLXVLM in Frameworks */,
+				B4B3AC7D2F39789000C76A9D /* MLXEmbedders in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		B4B3AC642F39740500C76A9D /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -33,6 +52,7 @@
 			isa = PBXGroup;
 			children = (
 				B4B3AC522F39681600C76A9D /* testingStuff */,
+				B4B3AC7B2F39789000C76A9D /* Frameworks */,
 				B4B3AC512F39681600C76A9D /* Products */,
 			);
 			sourceTree = "<group>";
@@ -41,8 +61,16 @@
 			isa = PBXGroup;
 			children = (
 				B4B3AC502F39681600C76A9D /* testingStuff.app */,
+				B4B3AC672F39740500C76A9D /* model.app */,
 			);
 			name = Products;
+			sourceTree = "<group>";
+		};
+		B4B3AC7B2F39789000C76A9D /* Frameworks */ = {
+			isa = PBXGroup;
+			children = (
+			);
+			name = Frameworks;
 			sourceTree = "<group>";
 		};
 /* End PBXGroup section */
@@ -65,9 +93,32 @@
 			);
 			name = testingStuff;
 			packageProductDependencies = (
+				B4B3AC7C2F39789000C76A9D /* MLXEmbedders */,
+				B4B3AC7E2F39789000C76A9D /* MLXLLM */,
+				B4B3AC802F39789000C76A9D /* MLXLMCommon */,
+				B4B3AC822F39789000C76A9D /* MLXVLM */,
 			);
 			productName = testingStuff;
 			productReference = B4B3AC502F39681600C76A9D /* testingStuff.app */;
+			productType = "com.apple.product-type.application";
+		};
+		B4B3AC662F39740500C76A9D /* model */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = B4B3AC6F2F39740700C76A9D /* Build configuration list for PBXNativeTarget "model" */;
+			buildPhases = (
+				B4B3AC632F39740500C76A9D /* Sources */,
+				B4B3AC642F39740500C76A9D /* Frameworks */,
+				B4B3AC652F39740500C76A9D /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = model;
+			packageProductDependencies = (
+			);
+			productName = model;
+			productReference = B4B3AC672F39740500C76A9D /* model.app */;
 			productType = "com.apple.product-type.application";
 		};
 /* End PBXNativeTarget section */
@@ -83,6 +134,9 @@
 					B4B3AC4F2F39681600C76A9D = {
 						CreatedOnToolsVersion = 26.2;
 					};
+					B4B3AC662F39740500C76A9D = {
+						CreatedOnToolsVersion = 26.2;
+					};
 				};
 			};
 			buildConfigurationList = B4B3AC4B2F39681600C76A9D /* Build configuration list for PBXProject "testingStuff" */;
@@ -94,12 +148,17 @@
 			);
 			mainGroup = B4B3AC472F39681600C76A9D;
 			minimizedProjectReferenceProxies = 1;
+			packageReferences = (
+				B4B3AC5E2F396C0200C76A9D /* XCRemoteSwiftPackageReference "mlx-swift" */,
+				B4B3AC5F2F396E8600C76A9D /* XCRemoteSwiftPackageReference "mlx-swift-lm" */,
+			);
 			preferredProjectObjectVersion = 77;
 			productRefGroup = B4B3AC512F39681600C76A9D /* Products */;
 			projectDirPath = "";
 			projectRoot = "";
 			targets = (
 				B4B3AC4F2F39681600C76A9D /* testingStuff */,
+				B4B3AC662F39740500C76A9D /* model */,
 			);
 		};
 /* End PBXProject section */
@@ -112,10 +171,24 @@
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
+		B4B3AC652F39740500C76A9D /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
 /* End PBXResourcesBuildPhase section */
 
 /* Begin PBXSourcesBuildPhase section */
 		B4B3AC4C2F39681600C76A9D /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		B4B3AC632F39740500C76A9D /* Sources */ = {
 			isa = PBXSourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
@@ -251,6 +324,7 @@
 				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
 				CODE_SIGN_STYLE = Automatic;
 				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = BRY78478QC;
 				ENABLE_PREVIEWS = YES;
 				GENERATE_INFOPLIST_FILE = YES;
 				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
@@ -282,6 +356,7 @@
 				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
 				CODE_SIGN_STYLE = Automatic;
 				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = BRY78478QC;
 				ENABLE_PREVIEWS = YES;
 				GENERATE_INFOPLIST_FILE = YES;
 				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
@@ -295,6 +370,68 @@
 				);
 				MARKETING_VERSION = 1.0;
 				PRODUCT_BUNDLE_IDENTIFIER = fun.testingStuff;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				STRING_CATALOG_GENERATE_SYMBOLS = YES;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_DEFAULT_ACTOR_ISOLATION = MainActor;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+		B4B3AC702F39740700C76A9D /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = fun.model;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				STRING_CATALOG_GENERATE_SYMBOLS = YES;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_DEFAULT_ACTOR_ISOLATION = MainActor;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		B4B3AC712F39740700C76A9D /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = fun.model;
 				PRODUCT_NAME = "$(TARGET_NAME)";
 				STRING_CATALOG_GENERATE_SYMBOLS = YES;
 				SWIFT_APPROACHABLE_CONCURRENCY = YES;
@@ -327,7 +464,58 @@
 			defaultConfigurationIsVisible = 0;
 			defaultConfigurationName = Release;
 		};
+		B4B3AC6F2F39740700C76A9D /* Build configuration list for PBXNativeTarget "model" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				B4B3AC702F39740700C76A9D /* Debug */,
+				B4B3AC712F39740700C76A9D /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
 /* End XCConfigurationList section */
+
+/* Begin XCRemoteSwiftPackageReference section */
+		B4B3AC5E2F396C0200C76A9D /* XCRemoteSwiftPackageReference "mlx-swift" */ = {
+			isa = XCRemoteSwiftPackageReference;
+			repositoryURL = "https://github.com/ml-explore/mlx-swift.git";
+			requirement = {
+				kind = upToNextMajorVersion;
+				minimumVersion = 0.30.3;
+			};
+		};
+		B4B3AC5F2F396E8600C76A9D /* XCRemoteSwiftPackageReference "mlx-swift-lm" */ = {
+			isa = XCRemoteSwiftPackageReference;
+			repositoryURL = "https://github.com/ml-explore/mlx-swift-lm.git";
+			requirement = {
+				kind = upToNextMajorVersion;
+				minimumVersion = 2.30.3;
+			};
+		};
+/* End XCRemoteSwiftPackageReference section */
+
+/* Begin XCSwiftPackageProductDependency section */
+		B4B3AC7C2F39789000C76A9D /* MLXEmbedders */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = B4B3AC5F2F396E8600C76A9D /* XCRemoteSwiftPackageReference "mlx-swift-lm" */;
+			productName = MLXEmbedders;
+		};
+		B4B3AC7E2F39789000C76A9D /* MLXLLM */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = B4B3AC5F2F396E8600C76A9D /* XCRemoteSwiftPackageReference "mlx-swift-lm" */;
+			productName = MLXLLM;
+		};
+		B4B3AC802F39789000C76A9D /* MLXLMCommon */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = B4B3AC5F2F396E8600C76A9D /* XCRemoteSwiftPackageReference "mlx-swift-lm" */;
+			productName = MLXLMCommon;
+		};
+		B4B3AC822F39789000C76A9D /* MLXVLM */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = B4B3AC5F2F396E8600C76A9D /* XCRemoteSwiftPackageReference "mlx-swift-lm" */;
+			productName = MLXVLM;
+		};
+/* End XCSwiftPackageProductDependency section */
 	};
 	rootObject = B4B3AC482F39681600C76A9D /* Project object */;
 }
